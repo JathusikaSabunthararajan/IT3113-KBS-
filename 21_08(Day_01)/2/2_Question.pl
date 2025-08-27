@@ -1,0 +1,11 @@
+animal(dog).
+fruit(kiwi).
+weapon(gun).
+hardware(keyboard).
+anroid_phone(samsung).
+male(kamal).
+student(john).
+student(jathu).
+black(elephant).
+shape(circle).
+vehicle(bus).
